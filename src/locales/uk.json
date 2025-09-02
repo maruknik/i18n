@@ -4,5 +4,12 @@
   "ukrainian": "Українська",
   "change_language": "Змінити мову",
   "close": "Закрити",
-  "select_language": "Оберіть мову"
+  "select_language": "Оберіть мову",
+  "calendar": "Календар",
+  "map": "Мапа",
+  "new": "Нове",
+  "profile": "Профіль",
+  "settings": "Налаштування",
+  "logout": "Вихід",
+  "toggle_theme": "Переключити тему"
 }

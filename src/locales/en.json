@@ -4,5 +4,12 @@
   "ukrainian": "Ukrainian",
   "change_language": "Change language",
   "close": "Close",
-  "select_language": "Select language"
+  "select_language": "Select language",
+  "calendar": "Calendar",
+  "map": "Map",
+  "new": "New",
+  "profile": "Profile",
+  "settings": "Settings",
+  "logout": "Logout",
+  "toggle_theme": "Toggle Theme"
 }
