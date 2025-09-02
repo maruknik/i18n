@@ -1,8 +1,15 @@
 import {StatusBar} from 'expo-status-bar';
-import {Button, StyleSheet, Text, View} from 'react-native';
+import {StyleSheet, Text, View} from 'react-native';
 import {useTranslation} from "react-i18next";
 import {useEffect} from "react";
 import {changeLanguage, loadLanguage} from "./i18n";
+import {NavigationContainer} from '@react-navigation/native';
+import {createBottomTabNavigator} from '@react-navigation/bottom-tabs';
+import CalendarScreen from "./screens/CalendarScreen";
+import MapScreen from "./screens/MapScreen";
+import NewScreen from "./screens/NewScreen";
+
+const Tab = createBottomTabNavigator();
 
 export default function App() {
     const {t} = useTranslation();
@@ -11,17 +18,14 @@ export default function App() {
         loadLanguage()
     }, []);
 
-    const handleLanguageChange = (lang)=>{
-        changeLanguage(lang);
-    }
-
     return (
-        <View style={styles.container}>
-            <Text>{t('welcome')}</Text>
-            <Button title={t('english')} onPress={()=>{handleLanguageChange('en')}}/>
-            <Button title={t('ukrainian')} onPress={()=>{handleLanguageChange('uk')}}/>
-            <StatusBar style="auto"/>
-        </View>
+        <NavigationContainer>
+            <Tab.Navigator>
+                <Tab.Screen name="Calendar" component={CalendarScreen} />
+                <Tab.Screen name="Map" component={MapScreen} />
+                <Tab.Screen name="New" component={NewScreen} />
+            </Tab.Navigator>
+        </NavigationContainer>
     );
 }
 
